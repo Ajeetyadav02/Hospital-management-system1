@@ -1,0 +1,17 @@
+Demo video script (30-90 seconds)
+
+1. Title slide: "Hospital Management System — Patient Module (40%)"
+2. Short voiceover: "This demo shows the Patient CRUD implemented in Java Swing with MySQL backend."
+3. Show README briefly (2–3 seconds).
+4. Run the app and demonstrate:
+   - Add new patient (fill form → Save)
+   - Search / List patients
+   - Edit a patient record and Save
+   - Delete a patient record
+5. End with "Next steps" slide listing remaining modules.
+
+Suggested screenshots for GitHub:
+- App main window (patient list)
+- Add Patient dialog / form
+- SQL schema screenshot or snippet
+- README preview
